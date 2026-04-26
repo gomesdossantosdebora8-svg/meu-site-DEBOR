@@ -1,0 +1,85 @@
+body {
+   color: rgb(228, 228, 228);
+   background-color: rgb(0, 0, 0);
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 16px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+
+img {
+    width 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid green
+}
+
+.center{
+    text-align: center;
+}
+
+h1 {
+    color: green;
+}
+
+
+
+<style>
+    body {
+        background-color: #fafafa;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .post {
+        background-color: white;
+        border: 1px solid #dbdbdb;
+        max-width: 500px;
+        width: 100%;
+    }
+
+    .post-header {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .post-image img {
+        width: 100%; /* Faz a imagem ocupar toda a largura */
+        display: block;
+    }
+
+    .post-actions {
+        padding: 10px 15px;
+        font-size: 20px;
+    }
+
+    .post-caption {
+        padding: 0 15px 10px 15px;
+        font-size: 14px;
+    }
+
+    .post-caption p {
+        margin-bottom: 5px; /* Espaço entre a legenda e as hashtags */
+    }
+
+    .hashtags {
+        color: #00376b; /* Cor clássica de links/hashtags */
+    }
+
+    .comments {
+        padding: 0 15px 15px 15px;
+        color: #8e8e8e;
+    }
+</style>
